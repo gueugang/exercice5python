@@ -1,0 +1,3 @@
+{ name, prenom, age, tel }
+{ ngoune, loic,12,65789 }
+{ ngoune, loic, 12, 65789 }
